@@ -1,18 +1,12 @@
 # DisasterWatch AI
 
-AI-Based Interactive Disaster Monitoring Dashboard Using Real-Time Weather and Earthquake Data from BMKG.
+Dasbor ini menyajikan informasi cuaca dan gempa bumi dari data terbuka BMKG. Pengguna dapat melihat lokasi pada peta, membandingkan data melalui grafik dan tabel, serta membaca ringkasan pada kartu peringatan.
 
-## Description
+Sistem mengolah data untuk mengelompokkan tingkat risiko dan menandai pola yang tidak biasa. Hasil analisis aplikasi perlu dibedakan dari peringatan resmi BMKG.
 
-DisasterWatch AI is an interactive web-based dashboard designed to monitor disaster-related information using BMKG open data. The system integrates weather and earthquake data, applies AI-based risk classification and anomaly detection, and visualizes the results using charts, maps, tables, and alert cards.
+## Teknologi
 
-## Tech Stack
-
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Express.js
-- Chart.js
-- Leaflet.js
-- BMKG Open Data
+- HTML, CSS, dan JavaScript untuk antarmuka.
+- Node.js dan Express.js untuk layanan aplikasi.
+- Chart.js untuk grafik dan Leaflet.js untuk peta.
+- Data terbuka BMKG sebagai sumber informasi.
